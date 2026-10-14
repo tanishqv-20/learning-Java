@@ -2,41 +2,27 @@ import java.util.*;
 
 public class Conditions {
    public static void main(String args[]) {
-       Scanner sc = new Scanner(System.in);
-       int a = sc.nextInt();
-       int b = sc.nextInt();
-       int operator = sc.nextInt();
 
+    int n = 5;
+     
+    // Outer loop
+    for(int i = 1; i <= n; i++) {
+        
+        // spaces 
+        for(int j =1 ; j <= n-1; j++) {
+            System.out.print(" ");
+        }
 
-       /**
-        * 1 -> +
-        * 2 -> -
-        * 3 -> *
-        * 4 -> /
-        * 5 -> %
-        */
+        //1st half numbers
+        for(j = i ; j >= 1; j--) {
+            System.out.print(j);
+        }
 
-
-       switch(operator) {
-           case 1 : System.out.println(a+b);
-           break;
-           case 2 : System.out.println(a-b);
-           break;
-           case 3 : System.out.println(a*b);
-           break;
-           case 4 : if(b == 0) {
-                       System.out.println("Invalid Division");
-                   } else {
-                       System.out.println(a/b);
-                   }
-	    break;
-           case 5 : if(b == 0) {
-                       System.out.println("Invalid Division");
-                   } else {
-                       System.out.println(a%b);
-                   }
-	    break; 
-           default : System.out.println("Invalid Operator");
-       }
+        // 2nd half numbers
+        for(int j = 2; j <= i; j++) {
+            System.out.print(j);
+        }
+        System.out.println();
+    }
    }
 }
