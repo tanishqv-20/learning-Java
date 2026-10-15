@@ -1,26 +1,15 @@
 import java.util.Scanner;
 
 public class Solutions {
-  public static void printSum(int n) {
-    int sum = 0;
+  public static Double getCircumference (Double radius) {
+    return 2 * 3.14 * radius;
 
-    for(int i = 1; i < n; i++) {
-      if( i % 2 != 0) {
-        sum = sum + i;
-      }
     }
-     
-    System.out.println(sum);
-  }
-     
+
     public static void main(String args[]) {
       Scanner sc = new Scanner(System.in);
-    
-      int n = sc.nextInt();
-      printSum(n);
-
-   
-
+      Double r = sc.nextDouble();
+      System.out.println(getCircumference(r));
     }
 
   }
