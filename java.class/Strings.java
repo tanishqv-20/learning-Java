@@ -3,19 +3,16 @@ import java.util.*;
 public class Strings {
 
   public static void main(String [] args) {
-  // Compare
-  String name1 = "Tony";
-  String name2 = "Tony";
-   
-  // s1 > s2 : +ve
-  // s1 = s2 : 0
-  // s1 < s2 : -ve
+  
+    StringBuilder sb = new StringBuilder("tony");
+     //Insert char
+     sb.insert(0, 'S');
+     System.out.println(sb);
 
-  if(name1.compareTo(name2) == 0) {
-  System.out.println("Strings are equal");
-  } else {
-    System.out.println("Strings are not equal");
-  }
+
+	//delete char
+     sb.delete(0, 1);
+     System.out.println(sb);
 
   }
 }
