@@ -1,18 +1,11 @@
 import java.util.*;
 
 public class Strings {
-String firstName = "Tony";
-       String secondName = "Stark";
-
-
-       String fullName = firstName + " " + secondName ;
-
-
-       for(int i=0; i<fullName.length(); i++) {
-           System.out.println(fullName.charAt(i));
-       }
-
-
-      
+   public static void main(String args[]) {
+     StringBuilder sb = new StringBuilder("tony");
+     //Insert char
+     sb.insert(0, 'S');
+     System.out.println(sb);
    }
+}
 
