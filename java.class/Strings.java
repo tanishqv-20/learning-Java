@@ -1,8 +1,12 @@
 public class Strings {
    public static void main(String args[]) {
-   StringBuilder sb = new StringBuilder("Tony");
-     //Set Char
-     System.out.println(sb.charAt(0));
+    StringBuilder sb = new StringBuilder("Tanishq");
+     sb.append("Vishwakarma");
+     System.out.println(sb); 
+
+
+     System.out.println(sb.length());
+
 
 
    }
