@@ -1,6 +1,6 @@
 public class Strings {
    public static void main(String args[]) {
-   StringBuilder sb = new StringBuilder("Earn It");
+   StringBuilder sb = new StringBuilder("I Don't Chase Vibes, I Set Them");
 
    for(int i = 0; i<sb.length()/2; i++) {
       int front = i;
@@ -13,7 +13,7 @@ public class Strings {
       sb.setCharAt(back, frontChar);
    }
 
-   System.out.println(sb);
+  System.out.println(sb);
 
   
    }
