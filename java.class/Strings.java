@@ -1,6 +1,6 @@
 public class Strings {
    public static void main(String args[]) {
-   StringBuilder sb = new StringBuilder("I Don't Chase Vibes, I Set Them");
+   StringBuilder sb = new StringBuilder("Kashi Vishwanath");
 
    for(int i = 0; i<sb.length()/2; i++) {
       int front = i;
