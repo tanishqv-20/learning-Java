@@ -1,6 +1,6 @@
 public class Strings {
    public static void main(String args[]) {
-   StringBuilder sb = new StringBuilder("I am a Java Developer");
+   StringBuilder sb = new StringBuilder("Earn It");
 
    for(int i = 0; i<sb.length()/2; i++) {
       int front = i;
