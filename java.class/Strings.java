@@ -1,6 +1,6 @@
 public class Strings {
    public static void main(String args[]) {
-   StringBuilder sb = new StringBuilder("Constants");
+   StringBuilder sb = new StringBuilder("Namak");
 
    for(int i = 0; i<sb.length()/2; i++) {
       int front = i;
